@@ -1,4 +1,4 @@
-## hi, I'm Amir 👋
+## hi, I'm Amir
 
 I'm a Software Engineer based in San Francisco 🌁
 
